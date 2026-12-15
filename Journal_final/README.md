@@ -92,7 +92,11 @@ Pour l'exposition, j'ai conçu une **page web de démonstration** qui tourne en 
 
 *Date : 10 décembre 2026*
 
-<!-- PHOTOS DE L'EXPO À AJOUTER ICI (envoyées par Marc) -->
+| | |
+|---|---|
+| ![Le lotus allumé pendant l'exposition](expo-lotus.jpg) | ![Démonstration : page web et lotus en fonctionnement](expo-demo.gif) |
+
+*À gauche : le lotus dans sa base nénuphar, à côté du pot avec le capteur, du cartel et de la page de démonstration. À droite : la page web et le lotus en fonctionnement pendant l'expo.* 🎥 [Vidéo de la démo (MP4)](expo-demo.mp4)
 
 Le matin, nous avons installé le lotus dans le bunker. L'après-midi, nous l'avons présenté au jury invité, Stéphanie Castonguay et Thierry Dumont, puis au public pendant le vernissage. Notre page de démonstration tournait en boucle à côté de l'objet.
 
