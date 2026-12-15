@@ -1,0 +1,287 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <variables>
+    <variable type="" id="S549vm3=tMn/5|uF4LQT">MusiqueEnCours</variable>
+  </variables>
+  <block type="input_on_loud_sound" x="0" y="30">
+    <statement name="HANDLER">
+      <block type="controls_if">
+        <value name="IF0">
+          <shadow type="logic_boolean" id="NG@1.IJpaLPn;p9C83EA">
+            <field name="BOOL">FALSE</field>
+          </shadow>
+          <block type="device_switch_direction"></block>
+        </value>
+        <statement name="DO0">
+          <block type="variables_set">
+            <field name="VAR" id="S549vm3=tMn/5|uF4LQT" variabletype="">MusiqueEnCours</field>
+            <value name="VALUE">
+              <shadow type="math_number" id="as8g%GtX]Vp{P@UXz)Z]">
+                <field name="NUM">0</field>
+              </shadow>
+              <block type="logic_boolean">
+                <field name="BOOL">TRUE</field>
+              </block>
+            </value>
+            <next>
+              <block type="control_run_in_parallel">
+                <statement name="HANDLER">
+                  <block type="function_call">
+                    <mutation name="Musique" functionid="68Ii14@u[K-S,0wc@j$A"></mutation>
+                    <field name="function_title">call</field>
+                    <field name="function_name">Musique</field>
+                    <next>
+                      <block type="variables_set">
+                        <field name="VAR" id="S549vm3=tMn/5|uF4LQT" variabletype="">MusiqueEnCours</field>
+                        <value name="VALUE">
+                          <shadow type="math_number" id="as8g%GtX]Vp{P@UXz)Z]">
+                            <field name="NUM">0</field>
+                          </shadow>
+                          <block type="logic_boolean">
+                            <field name="BOOL">FALSE</field>
+                          </block>
+                        </value>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+                <next>
+                  <block type="device_while">
+                    <value name="COND">
+                      <shadow type="logic_boolean" id="kDTu:+-W~)b`=S*n}E@1">
+                        <field name="BOOL">TRUE</field>
+                      </shadow>
+                      <block type="variables_get">
+                        <field name="VAR" id="S549vm3=tMn/5|uF4LQT" variabletype="">MusiqueEnCours</field>
+                      </block>
+                    </value>
+                    <statement name="DO">
+                      <block type="function_call">
+                        <mutation name="Animation" functionid="a/J*PdR@1=^TK;l6?tZG"></mutation>
+                        <field name="function_title">call</field>
+                        <field name="function_name">Animation</field>
+                      </block>
+                    </statement>
+                    <next>
+                      <block type="builtin_neopixel_clear"></block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </statement>
+  </block>
+  <block type="buttonEvent" x="470" y="16">
+    <field name="button">input.buttonA</field>
+    <field name="event">ButtonEvent.Click</field>
+    <statement name="HANDLER">
+      <block type="variables_set">
+        <field name="VAR" id="S549vm3=tMn/5|uF4LQT" variabletype="">MusiqueEnCours</field>
+        <value name="VALUE">
+          <shadow type="math_number" id="k=T`Q$.RQ`kgx]H$3JyZ">
+            <field name="NUM">0</field>
+          </shadow>
+          <block type="logic_boolean">
+            <field name="BOOL">TRUE</field>
+          </block>
+        </value>
+        <next>
+          <block type="function_call">
+            <mutation name="Musique" functionid="68Ii14@u[K-S,0wc@j$A"></mutation>
+            <field name="function_title">call</field>
+            <field name="function_name">Musique</field>
+            <next>
+              <block type="variables_set">
+                <field name="VAR" id="S549vm3=tMn/5|uF4LQT" variabletype="">MusiqueEnCours</field>
+                <value name="VALUE">
+                  <shadow type="math_number" id="k=T`Q$.RQ`kgx]H$3JyZ">
+                    <field name="NUM">0</field>
+                  </shadow>
+                  <block type="logic_boolean">
+                    <field name="BOOL">FALSE</field>
+                  </block>
+                </value>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+  <block type="function_definition" x="930" y="16">
+    <mutation name="Animation" functionid="a/J*PdR@1=^TK;l6?tZG"></mutation>
+    <field name="function_title">function</field>
+    <field name="function_name">Animation</field>
+    <statement name="STACK">
+      <block type="neopixel_show_ring_colors">
+        <field name="colors">`red red red red red red red red red red`</field>
+        <next>
+          <block type="device_pause">
+            <value name="pause">
+              <shadow type="timePicker">
+                <field name="ms">200</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="neopixel_show_ring_colors">
+                <field name="colors">`blue blue blue blue blue blue blue blue blue blue`</field>
+                <next>
+                  <block type="device_pause">
+                    <value name="pause">
+                      <shadow type="timePicker">
+                        <field name="ms">200</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+  <block type="function_definition" x="1210" y="16">
+    <mutation name="Musique" functionid="68Ii14@u[K-S,0wc@j$A"></mutation>
+    <field name="function_title">function</field>
+    <field name="function_name">Musique</field>
+    <statement name="STACK">
+      <block type="controls_repeat_ext">
+        <value name="TIMES">
+          <shadow type="math_whole_number">
+            <field name="NUM">4</field>
+          </shadow>
+        </value>
+        <statement name="DO">
+          <block type="controls_if">
+            <value name="IF0">
+              <shadow type="logic_boolean" id="-ltnkf8=r53;gu,}M+J;">
+                <field name="BOOL">TRUE</field>
+              </shadow>
+              <block type="variables_get">
+                <field name="VAR" id="S549vm3=tMn/5|uF4LQT" variabletype="">MusiqueEnCours</field>
+              </block>
+            </value>
+            <statement name="DO0">
+              <block type="playMelody">
+                <value name="melody">
+                  <shadow type="melody_editor">
+                    <field name="melody">"C5 C5 F F C5 C5 F F "</field>
+                  </shadow>
+                </value>
+                <value name="tempo">
+                  <shadow type="math_number_minmax">
+                    <mutation min="40" max="500" label="Number"></mutation>
+                    <field name="SLIDER">220</field>
+                  </shadow>
+                </value>
+              </block>
+            </statement>
+          </block>
+        </statement>
+      </block>
+    </statement>
+  </block>
+  <block type="buttonEvent" x="470" y="256">
+    <field name="button">input.buttonB</field>
+    <field name="event">ButtonEvent.Click</field>
+    <statement name="HANDLER">
+      <block type="variables_set">
+        <field name="VAR" id="S549vm3=tMn/5|uF4LQT" variabletype="">MusiqueEnCours</field>
+        <value name="VALUE">
+          <shadow type="math_number" id="Z}U3Sft*jXnzn#|nrag%">
+            <field name="NUM">0</field>
+          </shadow>
+          <block type="logic_boolean">
+            <field name="BOOL">TRUE</field>
+          </block>
+        </value>
+        <next>
+          <block type="controls_repeat_ext">
+            <value name="TIMES">
+              <shadow type="math_whole_number">
+                <field name="NUM">8</field>
+              </shadow>
+            </value>
+            <statement name="DO">
+              <block type="controls_if">
+                <value name="IF0">
+                  <shadow type="logic_boolean" id="-ltnkf8=r53;gu,}M+J;">
+                    <field name="BOOL">TRUE</field>
+                  </shadow>
+                  <block type="variables_get">
+                    <field name="VAR" id="S549vm3=tMn/5|uF4LQT" variabletype="">MusiqueEnCours</field>
+                  </block>
+                </value>
+                <statement name="DO0">
+                  <block type="function_call">
+                    <mutation name="Animation" functionid="a/J*PdR@1=^TK;l6?tZG"></mutation>
+                    <field name="function_title">call</field>
+                    <field name="function_name">Animation</field>
+                  </block>
+                </statement>
+              </block>
+            </statement>
+            <next>
+              <block type="variables_set">
+                <field name="VAR" id="S549vm3=tMn/5|uF4LQT" variabletype="">MusiqueEnCours</field>
+                <value name="VALUE">
+                  <shadow type="math_number" id="Z}U3Sft*jXnzn#|nrag%">
+                    <field name="NUM">0</field>
+                  </shadow>
+                  <block type="logic_boolean">
+                    <field name="BOOL">FALSE</field>
+                  </block>
+                </value>
+                <next>
+                  <block type="builtin_neopixel_clear"></block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+  <block type="pxt-on-start" x="1210" y="356">
+    <statement name="HANDLER">
+      <block type="builtin_neopixel_set_strip_color">
+        <value name="rgb">
+          <shadow type="colorNumberPicker">
+            <field name="value">0x00ff00</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="mixer_play_sound_until_done">
+            <field name="sound">music.jumpUp</field>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+  <block type="device_on_switch_moved" x="0" y="650">
+    <field name="direction">SwitchDirection.Left</field>
+    <statement name="HANDLER">
+      <block type="variables_set">
+        <field name="VAR" id="S549vm3=tMn/5|uF4LQT" variabletype="">MusiqueEnCours</field>
+        <value name="VALUE">
+          <shadow type="math_number" id="Z}U3Sft*jXnzn#|nrag%">
+            <field name="NUM">0</field>
+          </shadow>
+          <block type="logic_boolean">
+            <field name="BOOL">FALSE</field>
+          </block>
+        </value>
+        <next>
+          <block type="music_stop_all_sounds">
+            <next>
+              <block type="builtin_neopixel_clear"></block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+</xml>
